@@ -175,5 +175,37 @@ window.FLOWBOARD_ES = {
   "legal.updated": "&Uacute;ltima actualizaci&oacute;n: 01/09/2026",
   "legal.home": "Inicio",
   "legal.section": "Legal",
-  "legal.docs": "Documentos legales"
+  "legal.docs": "Documentos legales",
+
+  "nav.interviews": "Entrevistas",
+  "nav.team": "Equipo",
+
+  "prod.tag": "Sobre el producto",
+  "prod.title": "Conoce Flowboard en dos minutos",
+  "prod.text": "Un recorrido por la plataforma desde ambos lados: lo que gestiona RR.&nbsp;HH. y lo que cada persona consulta por s&iacute; misma.",
+  "prod.caption": "Video &middot; Recorrido del producto",
+  "prod.1.t": "Un expediente por persona",
+  "prod.1.d": "Ficha, organigrama, asistencia y boletas viven en el mismo registro del colaborador.",
+  "prod.2.t": "Dos vistas, un solo acceso",
+  "prod.2.d": "RR.&nbsp;HH. gestiona la organizaci&oacute;n y cada colaborador consulta su propia informaci&oacute;n.",
+  "prod.3.t": "Solicitudes trazables",
+  "prod.3.d": "Vacaciones, licencias y permisos con estado, responsable y fecha.",
+
+  "int.tag": "Entrevistas de validaci&oacute;n",
+  "int.title": "Preguntamos antes de construir",
+  "int.text": "Entrevistamos a equipos de RR.&nbsp;HH. y a colaboradores para validar el problema y la primera versi&oacute;n del producto.",
+  "int.caption": "Video &middot; Entrevistas con usuarios",
+  "int.1.t": "A qui&eacute;n entrevistamos",
+  "int.1.d": "Analistas de RR.&nbsp;HH. y colaboradores de organizaciones en crecimiento.",
+  "int.2.t": "Lo que m&aacute;s dol&iacute;a",
+  "int.2.d": "Escribe aqu&iacute; el principal problema que confirmaron las entrevistas.",
+  "int.3.t": "Lo que validaron",
+  "int.3.d": "Escribe aqu&iacute; la funcionalidad que m&aacute;s valoraron los entrevistados.",
+
+  "team.tag": "Sobre el equipo",
+  "team.title": "Las personas detr&aacute;s de Flowboard",
+  "team.text": "Somos Performily, un equipo de estudiantes de Ingenier&iacute;a de Software de la UPC.",
+  "team.caption": "Video &middot; Conoce al equipo",
+  "team.role": "Estudiante de Ingenier&iacute;a de Software",
+  "int.watch": "Ver las entrevistas"
 };
