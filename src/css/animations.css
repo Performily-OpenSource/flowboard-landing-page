@@ -100,6 +100,22 @@
   .menu[data-open="true"] a:nth-child(4) { animation-delay: 0.12s; }
   .menu[data-open="true"] a:nth-child(5) { animation-delay: 0.16s; }
 
+  .showcase__caption::before { animation: blink 2s ease-in-out infinite; }
+  #interviews .showcase__caption::before { animation-delay: 0.7s; }
+  #team .showcase__caption::before { animation-delay: 1.4s; }
+
+  .showcase__media { transition: box-shadow 0.3s var(--ease-out); }
+  @media (hover: hover) {
+    .showcase__media:hover { box-shadow: var(--glass-shadow-strong), 0 0 0 6px rgba(57, 96, 143, 0.08); }
+    .member.lift:hover .member__photo { transform: scale(1.08); }
+    .video--link:hover .video__play { transform: scale(1.1); }
+  }
+  .member__photo, .video__play { transition: transform 0.35s var(--ease-spring); }
+  .video__play { animation: pulse-ring 2.4s ease-in-out infinite; }
+
+  .menu[data-open="true"] a:nth-child(6) { animation-delay: 0.2s; }
+  .menu[data-open="true"] a:nth-child(7) { animation-delay: 0.24s; }
+
   .form__status:not([hidden]) { animation: pop-in 0.5s var(--ease-spring); }
 }
 

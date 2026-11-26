@@ -15,6 +15,8 @@
     var REVEAL_GROUPS = [
       { selector: ".section-head", type: "up" },
       { selector: ".figure", type: "up", stagger: true },
+      { selector: "#product .showcase__media", type: "left" },
+      { selector: "#product .showcase__point", type: "up", stagger: true },
       { selector: ".segment", type: "up", stagger: true },
       { selector: ".segments__note", type: "up" },
       { selector: ".module", type: "up", stagger: true },
@@ -22,13 +24,17 @@
       { selector: ".flow__grid > div", type: "up", stagger: true },
       { selector: ".matrix", type: "scale" },
       { selector: ".badge", type: "up", stagger: true },
+      { selector: "#interviews .showcase__media", type: "right" },
+      { selector: "#interviews .showcase__point", type: "up", stagger: true },
       { selector: ".faq__item", type: "up", stagger: true },
+      { selector: "#team .showcase__media", type: "scale" },
+      { selector: ".member", type: "up", stagger: true },
       { selector: ".closing__copy", type: "left" },
       { selector: ".form", type: "right" },
       { selector: ".site-footer__grid > *", type: "up", stagger: true }
     ];
 
-    var LIFT = ".figure, .segment, .module, .compat, .stage, .faq__item";
+    var LIFT = ".figure, .segment, .module, .compat, .stage, .faq__item, .showcase__point, .member";
     document.querySelectorAll(LIFT).forEach(function (el) { el.classList.add("lift"); });
 
     var revealTargets = [];
